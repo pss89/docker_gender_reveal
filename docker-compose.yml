@@ -1,0 +1,10 @@
+# version: '3.8'
+
+services:
+  gender-reveal:
+    build: .
+    image: gender-reveal-app:latest
+    container_name: gender_reveal_container
+    ports:
+      - "80:80"
+    restart: always
